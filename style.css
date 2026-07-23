@@ -1,0 +1,254 @@
+/*         -------Typography-------
+font-size:
+12px/16px/ 20px/ 24px/ 32px/ 40px/ 48px/ 62px 
+
+Background (page): Cream Tint 
+#fdf8f0 — warm off-white, feels inviting and food-blog-like, not clinical.
+Body text: Charcoal Shade 
+#2b2822 — warm near-black, easier on the eyes than pure black.
+Headings (h1, h2): Jollof Red Base 
+#c65d3b — ties directly to the dish, gives warmth and personality without being loud.
+Accent/buttons (e.g. your "Post Comment" button): Jollof Red Base for background, Cream Tint for text — or flip it for an outline style.
+Table header row background: Plantain Gold Tint 
+#f0c675 — a nice subtle callback to the fried plantain garnish, distinguishes the header row from data rows.
+Card/surface background (if you want the figure or form to sit in a slightly different shade box): Cream Shade 
+#e8ddc8.
+Borders/dividers: Charcoal Tint 
+#8a8378, used sparingly and lightly.
+
+font-weight:
+400 / 700
+
+line -height:
+1.2 / 1.5
+
+letter-spacing:
+0 / -2px
+
+Primary (Jollof Red)   Secondary (Cream)      Tertiary (Plantain Gold)   Grey (Charcoal)
+Tint:           #e8896a                #fdf8f0                 #f0c675                    #8a8378
+Base:           #c65d3b                #f5ede0                 #e0a94a                    #4a453d
+Shade:          #9c4429                #e8ddc8                 #b8842f                    #2b2822
+
+                White: #fffdf9         Black: #1a1712
+*/
+
+
+:root {
+    --primary: #c65d3b;
+    --primary-tint: #e8896a;
+    --primary-shade: #9c4429;
+
+    --bg-cream: #fdf8f0;
+    --cream-shade: #e8ddc8;
+
+    --gold: #e0a94a;
+    --gold-tint: #f0c675;
+    --gold-shade: #b8842f;
+
+    --text-charcoal: #2b2822;
+    --charcoal-tint: #8a8378;
+
+    --white: #fffdf9;
+    --black: #1a1712;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-family: 'Georgia', serif;
+    background-color:  var(--bg-cream)   ;
+    color: var(--text-charcoal);
+    line-height: 1.6;
+    font-size: 1.8rem;
+}
+
+.container{
+    max-width: 1600px;
+    margin: 0 auto;
+    width: 90%;
+    padding: 4rem 0;
+
+}
+
+nav{
+    background-color: var(--white);
+    border-bottom: 1px solid var(--charcoal-tint);
+    padding: 2rem 0;
+}
+
+.nav-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo{
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none;
+
+}
+
+.nav-links{
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: var(--charcoal-tint);
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.hero {
+    background-color: var(--bg-cream);
+    padding: 6rem 0;
+}
+
+.hero-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+
+.hero-content h1{
+    font-size: 4.8rem;
+    color: var(--text-charcoal);
+    margin-bottom: 1.5rem;
+}
+
+.rating{
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+}
+
+.hero-content p{
+    margin-bottom: 1.5rem;
+}
+
+.hero-img{
+    max-width: 500px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+.btn{
+padding: 1.0rem 2.2rem;
+border-radius: 16px;
+font-weight: 400;
+display: inline-block;
+text-decoration: none;
+margin-top: 2rem;
+
+}
+
+
+.btn-primary{
+    color: white;
+    background-color: rgb(2, 27, 2);
+}
+
+.btn-secondary{
+    color: white;
+    background-color: rgb(2, 27, 2); 
+}
+
+.hero-btn-container{
+    display: flex;
+    gap: 2rem;
+}
+
+h2{
+    color: var(--primary);
+    font-size: 3.2rem;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+}
+
+ul, ol {
+    margin-left: 2rem;
+    margin-bottom: 2rem;
+
+}
+
+ul, li, ol, li {
+    margin-bottom: 1rem ;
+    line-height: 1.6;
+}
+
+
+
+table{
+    width: 80%;
+    border-collapse: collapse;
+    margin-bottom: 3rem;
+}
+
+th, td {
+    padding: 1.2rem;
+    text-align: left;
+    border: 1px solid var(--charcoal-tint);
+
+}
+
+thead th{
+    background-color: var(--gold-tint);
+    color: var(--text-charcoal);
+    font-weight: 700;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 500px;
+}
+
+label{
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid var(--charcoal-tint);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1.6rem;
+}
+
+button[type="submit"] {
+    align-self: flex-start;
+    background-color: var(--primary);
+     color: var(--white);
+    border: none;
+    padding: 1.2rem 2.4rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--primary-shade);
+}
